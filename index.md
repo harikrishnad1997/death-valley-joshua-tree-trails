@@ -29,6 +29,7 @@ Every hike, viewpoint, and scramble on the trip, with its AllTrails page and a G
 - [Mon Dec 21 — Mojave National Preserve + transfer](#day-3)
 - [Tue Dec 22 — Joshua Tree west / central](#day-4)
 - [Wed Dec 23 — Joshua Tree east + the big hike](#day-5)
+- [Where to stay — hotels to book](#where-to-stay)
 - [Potential hikes to ask the ranger about](#potential-hikes)
 - [Visitor centers](#visitor-centers)
 - [Places to eat](#places-to-eat)
@@ -43,7 +44,7 @@ Every hike, viewpoint, and scramble on the trip, with its AllTrails page and a G
 - **Fri Dec 18:** work in Las Vegas till 2 PM PT, then Ice Age Fossils State Park, Lake Mead Visitor Center + Tule Springs in the afternoon; back ~6:30 PM, dinner downtown; 9 PM rental pickup at LAS, night drive to Furnace Creek via US-95 (Alien Center if the pickup is on time).
 - **Flights:** United. Out — **Thu Dec 17, UA 777**, ORD 8:20 PM → LAS 10:38 PM ([Track UA 777](https://www.flightaware.com/live/flight/UAL777/history/20261217/0230Z/KORD/KLAS)). Home — **Wed Dec 23, UA 2102**, LAS 11:50 PM → ORD 5:31 AM Thu Dec 24 ([Track UA 2102](https://www.flightaware.com/live/flight/UAL2102/history/20261223/0800Z/KLAS/KORD)).
 - **Route:** Death Valley first, then Mojave National Preserve on the Mon Dec 21 transfer day, then Joshua Tree.
-- **Lodging areas:** Death Valley Fri–Sun Dec 18–20 (Furnace Creek ×2, Pahrump ×1); Joshua Tree town Mon–Tue Dec 21–22 (2 nights).
+- **Lodging:** Las Vegas Thu Dec 17 (1 night); Death Valley Fri–Sun Dec 18–20 — Fri–Sat town still open (Pahrump, in-park, or Beatty), Sun Pahrump (decided); Joshua Tree town Mon–Tue Dec 21–22 (2 nights). Hotels and prices: [Where to stay](#where-to-stay).
 - **Park entry:** $30 per vehicle per park, or the $80 America the Beautiful pass covering both.
 - **Passport stamps:** bring the Collector's Edition book. Death Valley and Joshua Tree stamps at their visitor centers; the Mojave stamp is got at Hole-in-the-Wall on Mon Dec 21 (open Fri–Mon 10 AM–4 PM) — the same center also holds the Castle Mountains stamp. Barstow HQ is the backup if Hole-in-the-Wall is closed — verify by phone, 760-252-6104.
 
@@ -359,6 +360,62 @@ The last day: Mastodon Peak Loop at sunrise (leave Joshua Tree town ~5:15 AM, su
 - [**Arch Rock Nature Trail**](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) — a 1.2-mile loop to the park's best-known granite arch, a 30-foot span on the White Tank Campground trail. Good morning light.
 - [**Warren Peak**](https://www.google.com/maps/search/?api=1&query=34.0551,-116.4072) — a 5.7-mile out-and-back from the Black Rock Canyon trailhead to the 5,103-foot summit in the park's quiet northwest corner — panoramic views of San Gorgonio, San Jacinto, the Coachella Valley, and the Salton Sea. About 3–3.5 hours; the trailhead is at Black Rock Campground, near campsite 30 (a separate, isolated area — you leave the park via the west entrance and re-enter). The day's big hike, picked Dec 1 — 4.8/5 on AllTrails, the joint-best of the three.
 - [**Santa Rosa and San Jacinto Mountains National Monument Visitor Center (stamp) + Randall Henderson Loop**](https://www.google.com/maps/search/?api=1&query=33.6715,-116.4079) — the monument's visitor center on Highway 74 in Palm Desert (51-500 Hwy 74), open 8:30 AM–4 PM — get the passport stamp at the counter, then the Randall Henderson Loop, a 2.7-mile loop right from the visitor center lot (~1–1.5 hr, 426 ft gain). Arrive ~2:15 PM, done ~3:30 PM — then the drive to Las Vegas. (Pioneertown swapped out Nov 18.)
+
+## Where to stay — hotels to book {#where-to-stay}
+
+Six nights, two adults, one room. Nothing is booked yet — these are the places to book, with Expedia totals including taxes and fees, checked Dec 1, 2026. Prices move, so re-check before booking. Sunday in Pahrump is decided; Friday–Saturday is still open — Pahrump as one 3-night base is the cheapest path, in-park is the wake-up-at-the-trailheads path.
+
+### Thu Dec 17 — Las Vegas (1 night)
+
+Land 10:38 PM, sleep, rental pickup Fri 9 PM. Hotel Apache is downtown (Fremont), Westgate is on the north Strip — both ~15 minutes from LAS.
+
+| Hotel | Total (1 night) | Review | Cancellation |
+| --- | --- | --- | --- |
+| [Hotel Apache](https://www.expedia.com/Hotel.h39162220.Hotel-Information?tpid=1&mpe=1796160499&chkin=2026-12-17&chid=463770f4-0022-4a6d-b2ef-e43de73fdc1d&eapid=300641&chkout=2026-12-18&rm1=a2&langid=1033&mpd=USD&regionId=5456204&currency=USD&rateplanid=274234595&mpm=24&mpb=6.43&mpq=50.98&mpa=49.50&seocid=U.HOTEL.MUSE.AI) | $55.93 | 8.4/10 (1,189 reviews) | Free cancel before 4 PM Dec 14 |
+| [Westgate Las Vegas Resort & Casino](https://www.expedia.com/Hotel.h19558.Hotel-Information?tpid=1&mpe=1796160499&chkin=2026-12-17&chid=463770f4-0022-4a6d-b2ef-e43de73fdc1d&eapid=300641&chkout=2026-12-18&rm1=a2&langid=1033&mpd=USD&regionId=5456204&currency=USD&rateplanid=412589597&mpm=24&mpb=6.76&mpq=51.74&mpa=50.49&seocid=U.HOTEL.MUSE.AI) | $57.25 | 8.4/10 (7,491 reviews) | Free cancel before 3 PM Dec 14 |
+
+Westgate's $57.25 is a Black Friday rate (listed at $114.50). Cheaper rooms exist — Super 8 by Wyndham North Strip/Fremont $49.72 (7.0/10, non-refundable), Arizona Charlie's Boulder $47.45 (6.8/10) — at lower review scores; the cheapest listing ($37.74) is a shared hostel dorm, not a room for two.
+
+### Fri–Sun Dec 18–20 — Death Valley: three towns
+
+**Pahrump — one base for all three nights.** Saturday starts ~5:15 AM from Pahrump.
+
+| Hotel | Total (3 nights) | Review | Cancellation |
+| --- | --- | --- | --- |
+| [Pahrump Nugget Hotel and Casino](https://www.expedia.com/Hotel.h8365826.Hotel-Information?tpid=1&mpe=1796160498&chkin=2026-12-18&chid=b7302674-1339-46ec-a7a2-4346ae2cbfcd&eapid=300641&chkout=2026-12-21&rm1=a2&langid=1033&mpd=USD&mpc=32.70&regionId=9400&currency=USD&rateplanid=387012292&mpm=24&mpb=17.61&mpq=76.37&mpa=195.58&seocid=U.HOTEL.MUSE.AI) | $245.89 | 8.2/10 (1,495 reviews) | Non-refundable |
+| [Saddle West Hotel and Casino and RV Park](https://www.expedia.com/Hotel.h1066416.Hotel-Information?mpd=USD&tpid=1&mpe=1796160498&chkin=2026-12-18&mpm=24&chid=b7302674-1339-46ec-a7a2-4346ae2cbfcd&mpq=78.33&eapid=300641&chkout=2026-12-21&regionId=9400&currency=USD&rateplanid=205056751&rm1=a2&langid=1033&mpb=21.15&mpa=235.00&seocid=U.HOTEL.MUSE.AI) | $256.15 | 7.4/10 (1,068 reviews) | Free cancel before Dec 16 |
+| [K7 Bed and Breakfast](https://www.expedia.com/Hotel.h19691608.Hotel-Information?tpid=1&mpe=1796160498&chkin=2026-12-18&chid=b7302674-1339-46ec-a7a2-4346ae2cbfcd&eapid=300641&chkout=2026-12-21&rm1=a2&langid=1033&mpd=USD&regionId=9400&currency=USD&rateplanid=211015310&mpm=24&mpb=23.25&mpq=86.10&mpa=258.30&seocid=U.HOTEL.MUSE.AI) | $281.55 | 9.0/10 (977 reviews) | Free cancel before 3 PM Dec 17 |
+| [Best Western Pahrump Oasis](https://www.expedia.com/Hotel.h14268.Hotel-Information?tpid=1&mpe=1796160498&chkin=2026-12-18&chid=b7302674-1339-46ec-a7a2-4346ae2cbfcd&eapid=300641&chkout=2026-12-21&rm1=a2&langid=1033&mpd=USD&regionId=9400&currency=USD&rateplanid=405866629&mpm=24&mpb=30.37&mpq=112.47&mpa=337.40&seocid=U.HOTEL.MUSE.AI) | $367.77 | 7.8/10 (1,006 reviews) | Free cancel before 4 PM Dec 15 |
+| [Holiday Inn Express & Suites Pahrump](https://www.expedia.com/Hotel.h11288894.Hotel-Information?tpid=1&mpe=1796160498&chkin=2026-12-18&chid=b7302674-1339-46ec-a7a2-4346ae2cbfcd&eapid=300641&chkout=2026-12-21&rm1=a2&langid=1033&mpd=USD&regionId=9400&currency=USD&rateplanid=395467348&mpm=24&mpb=36.14&mpq=135.84&mpa=401.60&seocid=U.HOTEL.MUSE.AI) | $437.74 | 9.4/10 (1,003 reviews) | Non-refundable |
+
+Saddle West is the cheapest workable base (the Nugget is $10 less but non-refundable). Best Western's $367.77 is a Black Friday rate (listed at $525.38). Short Branch, the cheapest on Nov 22, has no 3-night rate on Expedia now.
+
+**In-park — two nights Fri–Sat, then Pahrump Sunday.** Wake up at the trailheads; Saturday's sunrise without the pre-dawn drive — but about 5× the Pahrump price for the same two nights. The Ranch was already ruled too expensive.
+
+| Hotel | Total (2 nights) | Review | Cancellation |
+| --- | --- | --- | --- |
+| [Stovepipe Wells Village Hotel](https://www.expedia.com/Hotel.h106093423.Hotel-Information?tpid=1&mpe=1796160498&chkin=2026-12-18&chid=fc825214-609e-4b4b-9767-c1d85ee38124&eapid=300641&chkout=2026-12-20&rm1=a2&langid=1033&mpd=USD&regionId=553248635077778726&currency=USD&rateplanid=399809043&mpm=24&mpb=98.02&mpq=417.26&mpa=816.89&seocid=U.HOTEL.MUSE.AI) | $914.91 | 8.8/10 (798 reviews) | Free cancel before 4 PM Dec 11 |
+| [The Ranch at Death Valley](https://www.expedia.com/Hotel.h893189.Hotel-Information?tpid=1&mpe=1796160498&chkin=2026-12-18&chid=fc825214-609e-4b4b-9767-c1d85ee38124&eapid=300641&chkout=2026-12-20&rm1=a2&langid=1033&mpd=USD&regionId=553248635077778726&currency=USD&rateplanid=384472518&mpm=24&mpb=116.42&mpq=493.32&mpa=970.18&seocid=U.HOTEL.MUSE.AI) | $1,086.60 | 8.4/10 (3,604 reviews) | Free cancel before 4 PM Dec 15 |
+| [The Inn at Death Valley](https://www.expedia.com/Hotel.h893179.Hotel-Information?mpd=USD&tpid=1&mpe=1796160498&chkin=2026-12-18&mpm=24&chid=fc825214-609e-4b4b-9767-c1d85ee38124&mpq=582.41&eapid=300641&chkout=2026-12-20&regionId=553248635077778726&currency=USD&rateplanid=204541723&rm1=a2&langid=1033&mpb=137.59&mpa=1146.58&seocid=U.HOTEL.MUSE.AI) | $1,284.17 | 8.8/10 (1,009 reviews) | Free cancel before 4 PM Dec 15 |
+
+**Beatty — two nights Fri–Sat, then Pahrump Sunday.** The middle distance, between Pahrump and the park.
+
+| Hotel | Total (2 nights) | Review | Cancellation |
+| --- | --- | --- | --- |
+| [Shady Lady Bed & Breakfast](https://www.expedia.com/Hotel.h33618017.Hotel-Information?mpd=USD&tpid=1&mpe=1796160498&chkin=2026-12-18&mpm=24&chid=1664e487-7705-4921-a92a-b6e77ef99bec&mpq=65.33&eapid=300641&chkout=2026-12-20&regionId=183546&currency=USD&rateplanid=264335997&rm1=a2&langid=1033&mpb=52.58&mpa=84.30&seocid=U.HOTEL.MUSE.AI) | $136.88 | 9.2/10 (677 reviews) | Free cancel before 6 PM Dec 15 |
+
+Beatty's main motels aren't on Expedia — the Shady Lady is the only listing there.
+
+### Mon–Tue Dec 21–22 — Joshua Tree town (2 nights)
+
+| Hotel | Total (2 nights) | Review | Cancellation |
+| --- | --- | --- | --- |
+| [Motel 6 Twentynine Palms](https://www.expedia.com/Hotel.h986069.Hotel-Information?tpid=1&mpe=1796160499&chkin=2026-12-21&chid=5e55fd7e-5299-48a8-a83a-e98c0a958482&eapid=300641&chkout=2026-12-23&rm1=a2&langid=1033&mpd=USD&regionId=6055932&currency=USD&rateplanid=411811629&mpm=24&mpb=8.80&mpq=41.79&mpa=82.26&seocid=U.HOTEL.MUSE.AI) | $91.06 | 7.8/10 (1,217 reviews) | Non-refundable |
+| [High Desert Motel](https://www.expedia.com/Hotel.h1159896.Hotel-Information?tpid=1&mpe=1796160499&chkin=2026-12-21&chid=5e55fd7e-5299-48a8-a83a-e98c0a958482&eapid=300641&chkout=2026-12-23&rm1=a2&langid=1033&mpd=USD&regionId=6055932&currency=USD&rateplanid=206340116&mpm=24&mpb=25.61&mpq=74.03&mpa=142.37&seocid=U.HOTEL.MUSE.AI) | $167.98 | 8.4/10 (1,004 reviews) | Free cancel before 2 PM Dec 20 |
+| [Americas Best Value Inn & Suites](https://www.expedia.com/Hotel.h908520.Hotel-Information?tpid=1&mpe=1796160499&chkin=2026-12-21&chid=5e55fd7e-5299-48a8-a83a-e98c0a958482&eapid=300641&chkout=2026-12-23&rm1=a2&langid=1033&mpd=USD&mpc=3.36&regionId=6055932&currency=USD&rateplanid=202406574&mpm=24&mpb=20.93&mpq=76.50&mpa=147.06&seocid=U.HOTEL.MUSE.AI) | $171.35 | 7.4/10 (1,006 reviews) | Free cancel before 3 PM Dec 20 |
+| [9 Palms Inn](https://www.expedia.com/Hotel.h7719696.Hotel-Information?tpid=1&mpe=1796160499&chkin=2026-12-21&chid=5e55fd7e-5299-48a8-a83a-e98c0a958482&eapid=300641&chkout=2026-12-23&rm1=a2&langid=1033&mpd=USD&regionId=6055932&currency=USD&rateplanid=203346131&mpm=24&mpb=16.60&mpq=79.00&mpa=158.00&seocid=U.HOTEL.MUSE.AI) | $174.60 | 7.8/10 (592 reviews) | Free cancel before 7 PM Dec 19 |
+
+Cheapest path for all six nights: Hotel Apache ($55.93) + Saddle West 3 nights ($256.15) + Motel 6 ($91.06) = **$403.14** — the Motel 6 is non-refundable; swapping in the free-cancel High Desert Motel makes it $480.06.
 
 ## Potential hikes to ask the ranger about {#potential-hikes}
 
