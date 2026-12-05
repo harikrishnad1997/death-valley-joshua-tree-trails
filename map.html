@@ -21,7 +21,7 @@
 <body>
 <div id="bar">
   <h1>Death Valley + Joshua Tree — Trip Map</h1>
-  <p>Every stop, color-coded by day. Use the layer filter (top right) to show one day at a time. Tap a pin for the stop name, distance, and a Google Maps link. Pins are numbered in visit order within each day; visitor centers are marked VC, hotels H.</p>
+  <p>Every stop, color-coded by day. Use the layer filter (top right) to show one day at a time. Tap a pin for the stop name, distance, and a Google Maps link. Pins are numbered in visit order within each day; visitor centers are marked VC, hotels H in pink, rentals R.</p>
 </div>
 <div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -30,13 +30,14 @@ var COLORS = { day0: "#8d6e63", day1: "#1d6fb8", day2: "#e07b00", day3: "#1e8e3e
 var DAYLABEL = { day0: "Fri Dec 18 — Las Vegas: Ice Age Fossils, Lake Mead + Tule Springs", day1: "Day 1 · Sat Dec 19 — Death Valley east/central", day2: "Day 2 · Sun Dec 20 — Death Valley canyons", day3: "Day 3 · Mon Dec 21 — Mojave + transfer", day4: "Day 4 · Tue Dec 22 — Joshua Tree west/central", day5: "Day 5 · Wed Dec 23 — Joshua Tree east + big hike", potential: "Potential — ask the ranger" };
 var STOPS = [
   // Fri Dec 18 — Las Vegas: Ice Age Fossils, Lake Mead + Tule Springs, then the night drive
-  { n: "H · Ellis Island Hotel Casino & Brewery", d: "day0", t: "BOOKED — Thu Dec 17 night (Priceline) · check-in after 3 PM, check-out Fri 11 AM · 4250 Koval Ln, Las Vegas · (702) 794-0888", z: 1000, lat: 36.1277, lng: -115.1499, q: "Ellis+Island+Hotel+Casino+%26+Brewery+Las+Vegas+NV" },
+  { n: "R · LAS — Enterprise rental pickup", d: "day0", t: "LAS Rent-A-Car Center, 7135 Gilespie St · Versa pickup Fri 11 AM (return 10 PM, $49.72) — the Friday day car · Rogue pickup Fri 9 PM (Nissan Rogue AWD, $383.48, through Wed 9 PM) — the car for the rest of the trip", z: 1000, lat: 36.06, lng: -115.1642, q: "Enterprise+Rent-A-Car+Las+Vegas+Airport+7135+Gilespie+St" },
+  { n: "H · Ellis Island Hotel Casino & Brewery", d: "day0", t: "BOOKED — Thu Dec 17 night (Priceline) · check-in after 3 PM, check-out Fri 11 AM · 4250 Koval Ln, Las Vegas · (702) 794-0888", c: "#d81b60", z: 1000, lat: 36.1277, lng: -115.1499, q: "Ellis+Island+Hotel+Casino+%26+Brewery+Las+Vegas+NV" },
   { n: "VC · Ice Age Fossils State Park", d: "day0", t: "Nevada state park on the Ice Age fossil beds · visitor center, mammoth exhibits, Megafauna Trail (0.3 mi) · STAMP for Tule Springs Fossil Beds · Wed–Sun 8 AM–4:30 PM, last entry 4 PM, $3/person", lat: 36.318764, lng: -115.205324, q: "Ice+Age+Fossils+State+Park+North+Las+Vegas+NV" },
   { n: "VC · Lake Mead Visitor Center", d: "day0", t: "Alan Bible Visitor Center, Boulder City · open daily 9 AM–4:30 PM · STAMP for Lake Mead", lat: 36.009907, lng: -114.796774, q: "Lake+Mead+Visitor+Center+Boulder+City+NV" },
   { n: "3 · Tule Springs Fossil Beds — Aliante trailhead", d: "day0", t: "Ice Age fossil beds · no visitor center on site · kiosk parking open 7 AM–7 PM", lat: 36.309226, lng: -115.18898, q: "Tule+Springs+Fossil+Beds+Aliante+Las+Vegas+NV" },
   { n: "4 · Area 51 Alien Center — CONDITIONAL", d: "day0", t: "Alien-themed roadside stop on US-95, Amargosa Valley · open daily 5 AM–11 PM · only if the 9 PM rental pickup runs on time", lat: 36.643747, lng: -116.395994, q: "Area+51+Alien+Center+Amargosa+Valley+NV" },
   // Day 1 — Sat Dec 19, Death Valley east/central
-  { n: "H · Saddle West Hotel Casino", d: "day1", t: "BOOKED · 3 nights Fri Dec 18–Mon Dec 21 · King, $256.15 · check-in 3 PM, check-out Mon 11 AM · free cancel before Dec 16 · 1220 S Hwy 160, Pahrump · (775) 727-1111", z: 1000, lat: 36.2029, lng: -115.979, q: "Saddle+West+Hotel+Casino+Pahrump+NV" },
+  { n: "H · Saddle West Hotel Casino", d: "day1", t: "BOOKED · 3 nights Fri Dec 18–Mon Dec 21 · King, $256.15 · check-in 3 PM, check-out Mon 11 AM · free cancel before Dec 16 · 1220 S Hwy 160, Pahrump · (775) 727-1111", c: "#d81b60", z: 1000, lat: 36.2029, lng: -115.979, q: "Saddle+West+Hotel+Casino+Pahrump+NV" },
   { n: "1 · Zabriskie Point / Badlands Loop", d: "day1", t: "2.6 mi · the first stop of the trip — golden badlands ridges", lat: 36.42085, lng: -116.8099, q: "Zabriskie+Point+Death+Valley+National+Park+CA" },
   { n: "2 · Dante's View", d: "day1", t: "0.9 mi · 5,000 ft above Badwater Basin", lat: 36.220659, lng: -116.726753, q: "Dante%27s+View+Death+Valley+National+Park+CA" },
   { n: "3 · Badwater Salt Flat Trail", d: "day1", t: "1.9 mi · lowest point in North America, -282 ft", lat: 36.25033, lng: -116.825858, q: "Badwater+Basin+Death+Valley+National+Park+CA" },
@@ -46,7 +47,7 @@ var STOPS = [
   { n: "6 · Harmony Borax Works Interpretive Trail", d: "day1", t: "0.4 mi · 1880s borax mining ruins and the twenty-mule-team story", lat: 36.47982, lng: -116.87107, q: "Harmony+Borax+Works+Death+Valley+National+Park+CA" },
   { n: "7 · Salt Creek Interpretive Trail", d: "day1", t: "0.5 mi · ADA boardwalk loop over a salt creek · rare Salt Creek pupfish · reopened Feb 2026", lat: 36.5906, lng: -116.9906, q: "Salt+Creek+Interpretive+Trail+Death+Valley+National+Park+CA" },
   // Day 2 — Sun Dec 20, Death Valley canyons
-  { n: "H · Saddle West Hotel Casino", d: "day2", t: "BOOKED · 3 nights Fri Dec 18–Mon Dec 21 · King, $256.15 · check-in 3 PM, check-out Mon 11 AM · free cancel before Dec 16 · 1220 S Hwy 160, Pahrump · (775) 727-1111", z: 1000, lat: 36.2029, lng: -115.979, q: "Saddle+West+Hotel+Casino+Pahrump+NV" },
+  { n: "H · Saddle West Hotel Casino", d: "day2", t: "BOOKED · 3 nights Fri Dec 18–Mon Dec 21 · King, $256.15 · check-in 3 PM, check-out Mon 11 AM · free cancel before Dec 16 · 1220 S Hwy 160, Pahrump · (775) 727-1111", c: "#d81b60", z: 1000, lat: 36.2029, lng: -115.979, q: "Saddle+West+Hotel+Casino+Pahrump+NV" },
   { n: "1 · Golden Canyon Trail (to Red Cathedral)", d: "day2", t: "Hike in through Golden Canyon, out through Gower Gulch — one 4.3 mi loop", lat: 36.420745, lng: -116.846614, q: "Golden+Canyon+Trail+Death+Valley+National+Park+CA" },
   { n: "2 · Gower Gulch Loop", d: "day2", t: "4.3 mi loop with Golden Canyon", lat: 36.41647, lng: -116.835842, q: "Gower+Gulch+Death+Valley+National+Park+CA" },
   { n: "3 · Desolation Canyon Trail", d: "day2", t: "3.8 mi · badlands canyon off the valley floor", lat: 36.395833, lng: -116.83877, q: "Desolation+Canyon+Death+Valley+National+Park+CA" },
@@ -55,7 +56,7 @@ var STOPS = [
   { n: "5 · Mesquite Flat Sand Dunes Trail", d: "day2", t: "2 mi · sunset stop — tallest dune is ~100 ft", lat: 36.6618711, lng: -117.0962487, q: "Mesquite+Flat+Sand+Dunes+Death+Valley+National+Park+CA" },
   { n: "6 · Ubehebe Crater — OPTIONAL detour", d: "day2", t: "1.8 mi rim loop, ~1 hr · half-mile-wide volcanic crater, 500–777 ft deep · ~32 mi / ~45 min each way north of Stovepipe Wells — only if Desolation Canyon is dropped", lat: 37.0098, lng: -117.45082, q: "Ubehebe+Crater+Death+Valley+National+Park+CA" },
   // Day 3 — Mon Dec 21, Mojave + transfer
-  { n: "H · Saddle West Hotel Casino", d: "day3", t: "BOOKED · 3 nights Fri Dec 18–Mon Dec 21 · King, $256.15 · check-in 3 PM, check-out Mon 11 AM · free cancel before Dec 16 · 1220 S Hwy 160, Pahrump · (775) 727-1111", z: 1000, lat: 36.2029, lng: -115.979, q: "Saddle+West+Hotel+Casino+Pahrump+NV" },
+  { n: "H · Saddle West Hotel Casino", d: "day3", t: "BOOKED · 3 nights Fri Dec 18–Mon Dec 21 · King, $256.15 · check-in 3 PM, check-out Mon 11 AM · free cancel before Dec 16 · 1220 S Hwy 160, Pahrump · (775) 727-1111", c: "#d81b60", z: 1000, lat: 36.2029, lng: -115.979, q: "Saddle+West+Hotel+Casino+Pahrump+NV" },
   { n: "1 · Travelers Monument — OPTIONAL", d: "day3", t: "~2 mi round trip · rock pile on Soda Lake, Old Mojave Road mile ~100 · carry a rock across and add it · dry lakebed only", lat: 35.13084, lng: -116.09527, q: "Travelers+Monument+Mojave+National+Preserve+CA" },
   { n: "2a · Castle Mountains National Monument — OPTIONAL", d: "day3", t: "Instead of Teutonia Peak · graded dirt Walking Box Ranch Road off Nipton Rd (I-15 exit 286) · ~3.5–4 hr round trip · no visitor services", lat: 35.291563, lng: -115.093561, q: "Castle+Mountains+National+Monument" },
   { n: "2 · Teutonia Peak Trail", d: "day3", t: "3.2 mi · Joshua tree forest hike to a rocky summit over Cima Dome", lat: 35.31625, lng: -115.5525, q: "Teutonia+Peak+Trail+Mojave+National+Preserve+CA" },
@@ -68,7 +69,7 @@ var STOPS = [
   // Day 4 — Tue Dec 22, Joshua Tree west/central
   { n: "1 · Ryan Mountain Trail", d: "day4", t: "2.9 mi · 1,050 ft climb, panoramic summit — do it early", lat: 34.00257, lng: -116.13594, q: "Ryan+Mountain+Joshua+Tree+National+Park+CA" },
   { n: "VC · Joshua Tree Visitor Center", d: "day4", t: "Downtown Joshua Tree visitor center · open daily 7:30 AM–5 PM · STAMP for Joshua Tree · the only center with food inside (Roadrunner Grab+Go Café)", lat: 34.1339, lng: -116.3155, q: "Joshua+Tree+Visitor+Center+Joshua+Tree+National+Park+CA" },
-  { n: "H · Safari Motor Inn", d: "day4", t: "BOOKED · 2 nights Mon Dec 21–Wed Dec 23 · 1 queen, $148 total, pay at property · check-in after 2 PM, before 9:30 PM · check-out before 11 AM · 61959 29 Palms Hwy, Joshua Tree · (760) 366-1113 — hotel pin sits ~350 m from the visitor-center pin, so it is listed after it to draw on top", z: 1000, lat: 34.1345296, lng: -116.3116181, q: "Safari+Motor+Inn+Joshua+Tree+CA" },
+  { n: "H · Safari Motor Inn", d: "day4", t: "BOOKED · 2 nights Mon Dec 21–Wed Dec 23 · 1 queen, $148 total, pay at property · check-in after 2 PM, before 9:30 PM · check-out before 11 AM · 61959 29 Palms Hwy, Joshua Tree · (760) 366-1113 — hotel pin sits ~350 m from the visitor-center pin, so it is listed after it to draw on top", c: "#d81b60", z: 1000, lat: 34.1345296, lng: -116.3116181, q: "Safari+Motor+Inn+Joshua+Tree+CA" },
   { n: "2 · Hidden Valley Nature Trail", d: "day4", t: "1.0 mi · boulder-enclosed valley loop", lat: 34.012466, lng: -116.168057, q: "Hidden+Valley+Joshua+Tree+National+Park+CA" },
   { n: "3 · Barker Dam Trail", d: "day4", t: "1.3 mi · historic dam, water, and petroglyphs", lat: 34.0251, lng: -116.142, q: "Barker+Dam+Joshua+Tree+National+Park+CA" },
   { n: "3a · Wall Street Mill", d: "day4", t: "1.8 mi · 1930s gold mill, rusted cars, Wonderland Ranch ruins · OPTIONAL detour from the Barker Dam lot", lat: 34.036516, lng: -116.133988, q: "Wall+Street+Mill+Joshua+Tree+National+Park+CA" },
@@ -78,12 +79,13 @@ var STOPS = [
   { n: "7 · Inspiration Peak (from Keys View)", d: "day4", t: "1.9 mi · steep, partly unmarked climb from the Keys View lot — download the map first", lat: 33.93576, lng: -116.19551, q: "Mount+Inspiration+Joshua+Tree+National+Park+CA" },
   { n: "8 · Keys View", d: "day4", t: "0.1 mi · sunset overlook above Coachella Valley", lat: 33.92658, lng: -116.187214, q: "Keys+View+Joshua+Tree+National+Park+CA" },
   // Day 5 — Wed Dec 23, Joshua Tree east + big hike
-  { n: "H · Safari Motor Inn", d: "day5", t: "BOOKED · 2 nights Mon Dec 21–Wed Dec 23 · 1 queen, $148 total, pay at property · check-in after 2 PM, before 9:30 PM · check-out before 11 AM · 61959 29 Palms Hwy, Joshua Tree · (760) 366-1113", z: 1000, lat: 34.1345296, lng: -116.3116181, q: "Safari+Motor+Inn+Joshua+Tree+CA" },
+  { n: "H · Safari Motor Inn", d: "day5", t: "BOOKED · 2 nights Mon Dec 21–Wed Dec 23 · 1 queen, $148 total, pay at property · check-in after 2 PM, before 9:30 PM · check-out before 11 AM · 61959 29 Palms Hwy, Joshua Tree · (760) 366-1113", c: "#d81b60", z: 1000, lat: 34.1345296, lng: -116.3116181, q: "Safari+Motor+Inn+Joshua+Tree+CA" },
   { n: "0a · Oasis of Mara", d: "day5", t: "0.5 mi · paved fan-palm oasis loop at the Twentynine Palms visitor center · OPTIONAL first stop before Mastodon · partly closed after Sep 2025 flooding (closed past the oasis)", lat: 34.128, lng: -116.038, q: "Oasis+of+Mara+Joshua+Tree+National+Park+CA" },
   { n: "0 · Mastodon Peak Loop", d: "day5", t: "3 mi loop · sunrise hike — summit for the 6:46 AM sunrise · from the Cottonwood Spring lot", lat: 33.737, lng: -115.8107, q: "Mastodon+Peak+Joshua+Tree" },
   { n: "1 · Arch Rock Nature Trail", d: "day5", t: "1.2 mi · natural granite arch", lat: 33.9899, lng: -116.02275, q: "Arch+Rock+Trail+Joshua+Tree+National+Park+CA" },
   { n: "2 · Warren Peak", d: "day5", t: "Warren Peak (5,103 ft) via Black Rock Canyon · 5.7 mi out-and-back, 3–3.5 hr · panoramic summit views — San Gorgonio, San Jacinto, Coachella Valley, Salton Sea · trailhead at Black Rock Campground, near campsite 30", lat: 34.0551, lng: -116.4072, q: "Warren+Peak+Joshua+Tree+National+Park" },
   { n: "VC · Santa Rosa and San Jacinto Mountains National Monument Visitor Center", d: "day5", t: "Monument visitor center on Hwy 74, Palm Desert · open 8:30 AM–4 PM · STAMP for Santa Rosa and San Jacinto Mountains NM · Randall Henderson Loop (2.7 mi) starts at the visitor center", lat: 33.6715, lng: -116.4079, q: "Santa+Rosa+and+San+Jacinto+Mountains+National+Monument+Visitor+Center+Palm+Desert+CA" },
+  { n: "R · LAS — Enterprise rental return", d: "day5", t: "LAS Rent-A-Car Center, 7135 Gilespie St · Rogue return Wed 9 PM · then UA 2102 LAS 11:50 PM → ORD 5:31 AM", z: 1000, lat: 36.06, lng: -115.1642, q: "Enterprise+Rent-A-Car+Las+Vegas+Airport+7135+Gilespie+St" },
   { n: "P · Sidewinder Canyon", d: "potential", t: "5 mi, 6 hr · slot canyons with dryfall scrambling, unmarked · trailhead off Badwater Road", lat: 36.06465, lng: -116.744785, q: "Sidewinder+Canyon+Death+Valley+National+Park" },
   { n: "P · Fall Canyon / Titus Canyon west entrance", d: "potential", t: "Fall Canyon trailhead (6 mi) · west entrance to Titus Canyon — the 27-mi one-way drive is CLOSED until ~May 2027", lat: 36.822117, lng: -117.174067, q: "Fall+Canyon+Death+Valley+National+Park" },
   { n: "P · Little Hebe Crater", d: "potential", t: "Smaller crater on the Ubehebe loop, ~0.5 mi in · ~30 min · only if the Ubehebe detour happens", lat: 37.00438, lng: -117.45146, q: "Little+Hebe+Crater+Death+Valley" },
@@ -111,7 +113,7 @@ Object.keys(DAYLABEL).forEach(function (k) { layers[k] = L.layerGroup(); if (!on
 var bounds = [];
 STOPS.forEach(function (s) {
   var num = s.n.split(" ")[0];
-  var icon = L.divIcon({ className: "", html: '<div class="pin" style="background:' + COLORS[s.d] + '">' + num + '</div>', iconSize: [24, 24], iconAnchor: [12, 12] });
+  var icon = L.divIcon({ className: "", html: '<div class="pin" style="background:' + (s.c || COLORS[s.d]) + '">' + num + '</div>', iconSize: [24, 24], iconAnchor: [12, 12] });
   var html = "<b>" + s.n + "</b><br>" + s.t + '<br><a href="https://www.google.com/maps/search/?api=1&query=' + s.lat + ',' + s.lng + '" target="_blank" rel="noopener">Open in Google Maps</a>';
   L.marker([s.lat, s.lng], { icon: icon, zIndexOffset: s.z || 0 }).bindPopup(html).addTo(layers[s.d]);
   if (!onlyDay || s.d === onlyDay) { bounds.push([s.lat, s.lng]); }
