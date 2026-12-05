@@ -168,6 +168,8 @@ Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils Stat
 
 **Leave from the hotel:** ~2:00 PM, after work (Ellis Island Hotel Casino & Brewery, 4250 Koval Ln — ~31-min drive to Ice Age Fossils).
 
+**Hotel:** [Ellis Island Hotel Casino & Brewery](https://www.google.com/maps/search/?api=1&query=36.1277,-115.1499), 4250 Koval Lane, Las Vegas, NV 89109 (702-794-0888) — BOOKED, Thu Dec 17 night; check-in after 3 PM, check-out Fri 11 AM.
+
 <iframe src="map.html?day=day0" width="100%" style="border:1px solid #ccc; border-radius:8px; height:60vh; min-height:420px;" title="Map for Friday Dec 18 — Las Vegas: Ice Age Fossils, Lake Mead + Tule Springs"></iframe>
 
 [Open the map for Friday full-screen](map.html?day=day0)
@@ -196,6 +198,8 @@ Sleep: Furnace Creek (arrive ~midnight, ~12:30 AM with the Alien Center stop).
 The easy first day: the classic east-side viewpoints in one loop — Zabriskie Point's badlands at the start, Dante's View looking down 5,000 feet to Badwater, the salt flats, then Natural Bridge and Artist's Palette on the way back north to Furnace Creek. The afternoon is open, so the day ends with the Salt Creek pupfish boardwalk, a short drive west on CA-190.
 
 **Leave from the hotel:** ~5:15 AM (Pahrump base — hotel still to re-book after the Holiday Inn Express cancellation; ~72-min drive to Zabriskie, ~6:15 AM if you stay in-park).
+
+**Hotel:** Pahrump — to be re-booked (Holiday Inn Express cancelled Dec 4).
 
 <iframe src="map.html?day=day1" width="100%" style="border:1px solid #ccc; border-radius:8px; height:60vh; min-height:420px;" title="Map for Saturday Dec 19 — Death Valley east/central"></iframe>
 
@@ -234,6 +238,8 @@ The canyon day, and the longest hiking day in Death Valley. Golden Canyon and Go
 
 **Leave from the hotel:** ~5:40 AM (Pahrump base — hotel still to re-book; ~80-min drive to Golden Canyon, ~6:45 AM if you stay in-park).
 
+**Hotel:** Pahrump — to be re-booked (Holiday Inn Express cancelled Dec 4).
+
 <iframe src="map.html?day=day2" width="100%" style="border:1px solid #ccc; border-radius:8px; height:60vh; min-height:420px;" title="Map for Sunday Dec 20 — Death Valley canyons"></iframe>
 
 [Open the map for Sunday full-screen](map.html?day=day2)
@@ -267,7 +273,9 @@ Sleep: Pahrump — hotel still to re-book (Holiday Inn Express cancelled Dec 4).
 
 The transfer day is now a full Mojave day — and a long one. Leave Pahrump by ~6 AM: south through Shoshone to Baker, then north on I-15 to Cima Road for Teutonia Peak and the White Cross memorial across the road from its trailhead, south through Kelso for the dunes and the depot exterior, east to Hole-in-the-Wall for the Rings Loop and the stamps, back west for the Lava Tube, then Amboy Crater as a viewpoint stop and Roy's on Route 66 before CA-62 to Joshua Tree town, arriving ~9–10 PM (estimate). The full 4.1-mile Amboy Crater loop no longer fits the day, so Amboy is a short stop, not a hike. One swap to know: the Lava Tube's light beams are a midday thing (11 AM–1 PM), and in this order you'll reach the tube in the late afternoon — if the beams matter to you, do the tube right after the dunes and Hole-in-the-Wall after it, at the cost of ~30 minutes of backtracking. Wildrose Peak and Darwin Falls were dropped to make room for Mojave.
 
-**Leave from the hotel:** ~6:00 AM (Pahrump base — hotel still to re-book; ~2.5-hr drive to Teutonia Peak). Optional first stop: from Baker, back south on I-15 to Zzyzx for the Travelers Monument walk across Soda Lake — dry lakebed only, ~1 hr, and it pushes Teutonia to ~10 AM. A second optional: Castle Mountains National Monument instead of Teutonia Peak — north on I-15 to the Nipton exit, then Nipton Road and the graded dirt Walking Box Ranch Road to the monument boundary, ~3.5–4 hours round trip; the rest of the day runs ~1.5 hours later (Joshua Tree town ~11 PM).
+**Leave from the hotel:** ~6:00 AM (Pahrump base — hotel still to re-book; ~2.5-hr drive to Teutonia Peak).
+
+**Hotel:** Pahrump — to be re-booked (Holiday Inn Express cancelled Dec 4). Optional first stop: from Baker, back south on I-15 to Zzyzx for the Travelers Monument walk across Soda Lake — dry lakebed only, ~1 hr, and it pushes Teutonia to ~10 AM. A second optional: Castle Mountains National Monument instead of Teutonia Peak — north on I-15 to the Nipton exit, then Nipton Road and the graded dirt Walking Box Ranch Road to the monument boundary, ~3.5–4 hours round trip; the rest of the day runs ~1.5 hours later (Joshua Tree town ~11 PM).
 
 <iframe src="map.html?day=day3" width="100%" style="border:1px solid #ccc; border-radius:8px; height:60vh; min-height:420px;" title="Map for Monday Dec 21 — Mojave + transfer"></iframe>
 
@@ -307,6 +315,8 @@ Sleep: Joshua Tree town / Yucca Valley.
 The full Joshua Tree day: Ryan Mountain first for the morning light, then the short loops — Hidden Valley, Barker Dam, Hall of Horrors, Skull Rock, Split Rock — and up to Keys View for the afternoon, with the steep, partly unmarked Inspiration Peak climb from the Keys View lot before sunset at Keys View itself (4:40 PM; start the climb by ~2:30 PM). Wall Street Mill (the 1930s gold mill) is an optional detour from the Barker Dam lot — it doesn't move the afternoon times.
 
 **Leave from the hotel:** ~6:25 AM (Safari Motor Inn, Joshua Tree — ~30-min drive to Ryan Mountain; ~6:20 AM from Twentynine Palms).
+
+**Hotel:** [Safari Motor Inn](https://www.google.com/maps/search/?api=1&query=34.1345296,-116.3116181), 61959 29 Palms Hwy, Joshua Tree, CA 92252 (760-366-1113) — BOOKED, 2 nights Dec 21–23, $148, pay at property; check-in after 2 PM, before 9:30 PM; check-out before 11 AM.
 
 <iframe src="map.html?day=day4" width="100%" style="border:1px solid #ccc; border-radius:8px; height:60vh; min-height:420px;" title="Map for Tuesday Dec 22 — Joshua Tree west/central"></iframe>
 
@@ -348,6 +358,8 @@ Sleep: Joshua Tree town.
 The last day: Mastodon Peak Loop at sunrise (leave the Safari Motor Inn ~4:30 AM — the drive to Cottonwood Spring is ~80–95 min via Park Blvd and Pinto Basin Road — summit for the 6:46 AM sunrise), Arch Rock, then Warren Peak via Black Rock — the big hike, picked Dec 1 for its panoramic summit views. An optional first stop, if you leave early (~4:15 AM): the Oasis of Mara palm loop at the Twentynine Palms visitor center — a quick look only. Cholla Cactus Garden is out — fully closed Nov 30, 2026–Apr 29, 2027 for trail work. No Barstow detour anymore — the Mojave stamp was got at Hole-in-the-Wall on Monday — so after the hike it's south to Palm Desert for the Santa Rosa and San Jacinto Mountains National Monument stamp and the Randall Henderson loop, then the drive to Las Vegas for the Wednesday night flight home (car back by 9 PM, UA 2102 at 11:50 PM — [Track UA 2102](https://www.flightaware.com/live/flight/UAL2102/history/20261223/0800Z/KLAS/KORD)).
 
 **Leave from the hotel:** ~4:30 AM (Safari Motor Inn, Joshua Tree — ~80–95-min drive to Cottonwood Spring; ~4:15 AM with the optional Oasis of Mara first stop).
+
+**Hotel:** [Safari Motor Inn](https://www.google.com/maps/search/?api=1&query=34.1345296,-116.3116181), 61959 29 Palms Hwy, Joshua Tree, CA 92252 (760-366-1113) — BOOKED, 2 nights Dec 21–23, $148, pay at property; check-in after 2 PM, before 9:30 PM; check-out before 11 AM.
 
 <iframe src="map.html?day=day5" width="100%" style="border:1px solid #ccc; border-radius:8px; height:60vh; min-height:420px;" title="Map for Wednesday Dec 23 — Joshua Tree east + the big hike"></iframe>
 
