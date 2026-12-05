@@ -541,6 +541,7 @@ December desert: mild days, cold mornings and nights, no cell service in the par
 - [ ] Fruit that travels well — bananas, apples
 - [ ] Coffee — a big bag, for the mornings
 - [ ] Coke Zero — a case (or two) for the drives
+- [ ] Water — a case of bottled water, for the hikes and the long drives
 - [ ] Crackers
 - [ ] A butter knife, napkins, and zip bags for the sandwiches
 
