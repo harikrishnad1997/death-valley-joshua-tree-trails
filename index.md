@@ -196,7 +196,7 @@ Sleep: Saddle West Hotel Casino, Pahrump — night drive via Furnace Creek (arri
 
 The easy first day: the classic east-side viewpoints in one loop — Zabriskie Point's badlands at the start, Dante's View looking down 5,000 feet to Badwater, the salt flats, then Natural Bridge and Artist's Palette on the way back north to Furnace Creek. The afternoon is open, so the day ends with the Salt Creek pupfish boardwalk, a short drive west on CA-190.
 
-**Leave from the hotel:** ~5:15 AM (Saddle West Hotel Casino, Pahrump — ~72-min drive to Zabriskie, ~6:15 AM if you stay in-park).
+**Leave from the hotel:** ~5:15 AM (Saddle West Hotel Casino, Pahrump — ~72-min drive to Zabriskie, arrive ~6:27 AM for the 6:54 AM sunrise).
 
 **Hotel:** [Saddle West Hotel Casino](https://www.google.com/maps/search/?api=1&query=36.2029,-115.979), 1220 S Hwy 160, Pahrump, NV 89048 (775-727-1111) — BOOKED, 3 nights Dec 18–21, King, $256.15; check-in 3 PM, check-out Mon 11 AM; free cancel before Dec 16.
 
@@ -235,7 +235,7 @@ Sleep: Saddle West Hotel Casino, Pahrump.
 
 The canyon day, and the longest hiking day in Death Valley. Golden Canyon and Gower Gulch combine into one 4.3-mile loop — hike in through Golden Canyon, out through Gower Gulch — then Desolation and Mosaic Canyons, and the day ends at Mesquite Flat Sand Dunes for sunset (4:35 PM).
 
-**Leave from the hotel:** ~5:40 AM (Saddle West Hotel Casino, Pahrump — ~80-min drive to Golden Canyon, ~6:45 AM if you stay in-park).
+**Leave from the hotel:** ~5:40 AM (Saddle West Hotel Casino, Pahrump — ~80-min drive to Golden Canyon, arrive ~7:00 AM).
 
 **Hotel:** [Saddle West Hotel Casino](https://www.google.com/maps/search/?api=1&query=36.2029,-115.979), 1220 S Hwy 160, Pahrump, NV 89048 (775-727-1111) — BOOKED, 3 nights Dec 18–21, King, $256.15; check-in 3 PM, check-out Mon 11 AM; free cancel before Dec 16.
 
@@ -272,7 +272,7 @@ Sleep: Saddle West Hotel Casino, Pahrump.
 
 The transfer day is now a full Mojave day — and a long one. Leave Pahrump by ~6 AM: south through Shoshone to Baker, then north on I-15 to Cima Road for Teutonia Peak and the White Cross memorial across the road from its trailhead, south through Kelso for the dunes and the depot exterior, east to Hole-in-the-Wall for the Rings Loop and the stamps, back west for the Lava Tube, then Amboy Crater as a viewpoint stop and Roy's on Route 66 before CA-62 to Joshua Tree town, arriving ~9–10 PM (estimate). The full 4.1-mile Amboy Crater loop no longer fits the day, so Amboy is a short stop, not a hike. One swap to know: the Lava Tube's light beams are a midday thing (11 AM–1 PM), and in this order you'll reach the tube in the late afternoon — if the beams matter to you, do the tube right after the dunes and Hole-in-the-Wall after it, at the cost of ~30 minutes of backtracking. Wildrose Peak and Darwin Falls were dropped to make room for Mojave.
 
-**Leave from the hotel:** ~6:00 AM (Saddle West Hotel Casino, Pahrump — ~2.5-hr drive to Teutonia Peak).
+**Leave from the hotel:** ~6:00 AM (Saddle West Hotel Casino, Pahrump — ~2.5-hr drive to Teutonia Peak, arrive ~8:30 AM).
 
 **Hotel:** [Saddle West Hotel Casino](https://www.google.com/maps/search/?api=1&query=36.2029,-115.979), 1220 S Hwy 160, Pahrump, NV 89048 (775-727-1111) — BOOKED, 3 nights Dec 18–21, King, $256.15; check-in 3 PM, check-out Mon 11 AM; free cancel before Dec 16. Optional first stop: from Baker, back south on I-15 to Zzyzx for the Travelers Monument walk across Soda Lake — dry lakebed only, ~1 hr, and it pushes Teutonia to ~10 AM. A second optional: Castle Mountains National Monument instead of Teutonia Peak — north on I-15 to the Nipton exit, then Nipton Road and the graded dirt Walking Box Ranch Road to the monument boundary, ~3.5–4 hours round trip; the rest of the day runs ~1.5 hours later (Joshua Tree town ~11 PM).
 
@@ -313,7 +313,7 @@ Sleep: Joshua Tree town / Yucca Valley.
 
 The full Joshua Tree day: Ryan Mountain first for the morning light, then the short loops — Hidden Valley, Barker Dam, Hall of Horrors, Skull Rock, Split Rock — and up to Keys View for the afternoon, with the steep, partly unmarked Inspiration Peak climb from the Keys View lot before sunset at Keys View itself (4:40 PM; start the climb by ~2:30 PM). Wall Street Mill (the 1930s gold mill) is an optional detour from the Barker Dam lot — it doesn't move the afternoon times.
 
-**Leave from the hotel:** ~6:25 AM (Safari Motor Inn, Joshua Tree — ~30-min drive to Ryan Mountain; ~6:20 AM from Twentynine Palms).
+**Leave from the hotel:** ~6:25 AM (Safari Motor Inn, Joshua Tree — ~30-min drive to Ryan Mountain, arrive ~6:55 AM).
 
 **Hotel:** [Safari Motor Inn](https://www.google.com/maps/search/?api=1&query=34.1345296,-116.3116181), 61959 29 Palms Hwy, Joshua Tree, CA 92252 (760-366-1113) — BOOKED, 2 nights Dec 21–23, $148, pay at property; check-in after 2 PM, before 9:30 PM; check-out before 11 AM.
 
@@ -500,9 +500,9 @@ No real grocery inside either park, so the packable food comes from the towns on
 
 ## Know before you go {#know-before-you-go}
 
-- **Download offline maps before the parks** — get AllTrails+ while on Wi-Fi in Las Vegas on Fri Dec 18. Cell service is spotty to nonexistent inside both parks.
+- **Download offline maps before the parks** — Google Maps areas, AllTrails trail maps, and the NPS app on home Wi-Fi before departure. Cell service is spotty to nonexistent inside both parks.
 - **Water and gas are scarce in Death Valley** — stock up in Las Vegas or Pahrump on Friday night.
-- **Friday's drive arrives ~midnight** — the Furnace Creek hotel must allow very late check-in.
+- **Friday's drive arrives ~1:20 AM** — flag the very late arrival with Saddle West in Pahrump (775-727-1111) so the room is held.
 - **No toll roads on this loop** — decline the toll pass at the rental counter.
 - **Parking lots fill up** — Golden Canyon, Ryan Mountain, Hidden Valley, Barker Dam, Split Rock and Keys View can all fill or close when full (NPS), so start early and if a lot is full, move on to the next stop and swing back.
 - **Table start times are estimates (~)** — built from the hike times and the day's anchors (sunrise/sunset, visitor center hours). Hike times are AllTrails' figures; where AllTrails lists none, the cell notes its source: (mirror) = AllTrails data on another site, (NPS) = the park service, (guides) = hiking guides.
