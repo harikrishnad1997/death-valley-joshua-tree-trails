@@ -40,7 +40,7 @@ Every hike, viewpoint, and scramble on the trip, with its AllTrails page and a G
 ## Trip at a glance {#trip-at-a-glance}
 
 - **Dates:** Dec 17–23, 2026 — fly into Las Vegas, five park days Sat Dec 19 – Wed Dec 23, fly home on the Wed night redeye.
-- **Fri Dec 18:** work in Las Vegas till 2 PM PT, then Ice Age Fossils State Park, Lake Mead Visitor Center + Tule Springs in the afternoon; back ~6:30 PM, dinner downtown; 9 PM at LAS: return the Versa, pick up the Rogue, night drive straight to Pahrump via Furnace Creek.
+- **Fri Dec 18:** work in Las Vegas till 2 PM PT, then Ice Age Fossils State Park, Lake Mead Visitor Center + Tule Springs in the afternoon; back ~6:30 PM, dinner downtown; 9 PM at LAS: return the Versa, pick up the Rogue, drive NV-160 straight to Pahrump, arrive ~10:30 PM.
 - **Flights:** United. Out — **Thu Dec 17, UA 777**, ORD 8:20 PM → LAS 10:38 PM ([Track UA 777](https://www.flightaware.com/live/flight/UAL777/history/20261217/0230Z/KORD/KLAS)). Home — **Wed Dec 23, UA 2102**, LAS 11:50 PM → ORD 5:31 AM Thu Dec 24 ([Track UA 2102](https://www.flightaware.com/live/flight/UAL2102/history/20261223/0800Z/KLAS/KORD)).
 - **Route:** Death Valley first, then Mojave National Preserve on the Mon Dec 21 transfer day, then Joshua Tree.
 - **Lodging:** Las Vegas Thu Dec 17 — Ellis Island Hotel Casino & Brewery, BOOKED; Pahrump Fri–Sun Dec 18–20 — Saddle West Hotel Casino, BOOKED ($256.15, 3 nights, King); Joshua Tree town Mon–Tue Dec 21–22 — Safari Motor Inn, BOOKED ($148). All three hotels booked.
@@ -163,7 +163,7 @@ Every stop on one map: 🟤 **Fri Dec 18** (Las Vegas: Ice Age Fossils, Lake Mea
 
 ## Fri Dec 18 — Las Vegas: Ice Age Fossils, Lake Mead + Tule Springs, then the night drive {#day-0}
 
-Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils State Park in North Las Vegas for the Tule Springs stamp and the fossil exhibits, the Lake Mead Visitor Center in Boulder City for the Lake Mead stamp, and the Tule Springs Fossil Beds trailhead — all in the Enterprise Versa picked up at LAS at 11 AM ($49.72 for the day). Back in Las Vegas ~6:30 PM for dinner downtown, then one stop at the LAS Rent-A-Car Center at 9 PM: return the Versa, pick up the Rogue, on the road ~9:20 PM for the night drive to Saddle West in Pahrump via Furnace Creek (US-95) — straight through, no Alien Center stop.
+Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils State Park in North Las Vegas for the Tule Springs stamp and the fossil exhibits, the Lake Mead Visitor Center in Boulder City for the Lake Mead stamp, and the Tule Springs Fossil Beds trailhead — all in the Enterprise Versa picked up at LAS at 11 AM ($49.72 for the day). Back in Las Vegas ~6:30 PM for dinner downtown, then one stop at the LAS Rent-A-Car Center at 9 PM: return the Versa, pick up the Rogue, on the road ~9:20 PM for the drive to Saddle West in Pahrump on NV-160 — about 1 hour 10 minutes, arrive ~10:30 PM.
 
 **Leave from the hotel:** ~2:00 PM, after work (Ellis Island Hotel Casino & Brewery, 4250 Koval Ln — ~31-min drive to Ice Age Fossils).
 
@@ -188,7 +188,7 @@ Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils Stat
 - [**Lake Mead Visitor Center**](https://www.google.com/maps/search/?api=1&query=36.009907,-114.796774) — the Alan Bible Visitor Center in Boulder City, open daily 9 AM–4:30 PM. Get the Lake Mead stamp here — a short stop this time, since the Tule Springs stamp is already in the book from Ice Age Fossils (this desk holds it too, as a backup). Exhibits, a park film, and a desert garden. Free to enter from the Boulder City side.
 - [**Tule Springs Fossil Beds — Aliante trailhead**](https://www.google.com/maps/search/?api=1&query=36.309226,-115.18898) — the monument protects Ice Age fossil beds (mammoth, dire wolf, ground sloth). No visitor center, restrooms, or water on site — the Aliante kiosk parking area (open 7 AM–7 PM) is the way in for a short walk on the beds. Bring water; there's no shade.
 
-Sleep: Saddle West Hotel Casino, Pahrump — night drive via Furnace Creek (arrive ~midnight), on to Pahrump ~1:35 AM.
+Sleep: Saddle West Hotel Casino, Pahrump — NV-160 from Las Vegas, arrive ~10:30 PM.
 
 ## Sat Dec 19 — Death Valley east / central {#day-1}
 
@@ -509,7 +509,7 @@ No real grocery inside either park, so the packable food comes from the towns on
 
 - **Download offline maps before the parks** — Google Maps areas, AllTrails trail maps, and the NPS app on home Wi-Fi before departure. Cell service is spotty to nonexistent inside both parks.
 - **Water and gas are scarce in Death Valley** — stock up in Las Vegas or Pahrump on Friday night.
-- **Friday's drive arrives ~1:35 AM** — the very late arrival is flagged with Saddle West in Pahrump (775-727-1111) so the room is held.
+- **Friday's drive arrives ~10:30 PM** — NV-160 straight from Las Vegas to Saddle West in Pahrump; the late arrival is flagged with the hotel (775-727-1111) either way.
 - **No toll roads on this loop** — decline the toll pass at the rental counter.
 - **Parking lots fill up** — Golden Canyon, Ryan Mountain, Hidden Valley, Barker Dam, Split Rock and Keys View can all fill or close when full (NPS), so start early and if a lot is full, move on to the next stop and swing back.
 - **Table start times are estimates (~)** — built from the hike times and the day's anchors (sunrise/sunset, visitor center hours). Hike times are AllTrails' figures; where AllTrails lists none, the cell notes its source: (mirror) = AllTrails data on another site, (NPS) = the park service, (guides) = hiking guides.
