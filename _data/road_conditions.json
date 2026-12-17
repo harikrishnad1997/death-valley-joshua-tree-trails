@@ -1,12 +1,23 @@
 {
-  "updated": "2026-12-16T14:56-06:00",
-  "updated_display": "Wed Dec 16, 2026, 2:56 PM CT",
+  "updated": "2026-12-17T11:50-06:00",
+  "updated_display": "Thu Dec 17, 2026, 11:50 AM CT",
   "parks": [
     {
       "code": "deva",
       "name": "Death Valley National Park",
       "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm",
-      "alerts": [],
+      "alerts": [
+        {
+          "title": "No Boating on Lake Manly (Badwater Basin)",
+          "category": "Information",
+          "description": "Launching or recovering any type of watercraft is prohibited. No flotation devices, including kayaks, paddleboards, or similar equipment, are permitted anywhere in the park."
+        },
+        {
+          "title": "Some roads closed; use caution on open roads",
+          "category": "Caution",
+          "description": "Some roads are closed for safety. Use caution on open roads in the park due to damage caused by flash flooding on December 1, 2026: Park only in parking lots; road shoulders are soft and vehicles can get stuck. Drive carefully to stay on road surface; holes exist in the shoulders at the edge of pavement. Debris such as dried mud and rocks are present on roads."
+        }
+      ],
       "roads": null
     },
     {
