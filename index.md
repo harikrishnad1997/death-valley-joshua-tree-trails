@@ -163,7 +163,7 @@ Every stop on one map: 🟤 **Fri Dec 18** (Las Vegas: Ice Age Fossils, Lake Mea
 
 ## Fri Dec 18 — Las Vegas: Ice Age Fossils, Lake Mead + Tule Springs, then the night drive {#day-0}
 
-Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils State Park in North Las Vegas for the Tule Springs stamp and the fossil exhibits, the Lake Mead Visitor Center in Boulder City for the Lake Mead stamp, and the Tule Springs Fossil Beds trailhead — all in the Enterprise Versa picked up at LAS at 11 AM ($49.72 for the day). Back in Las Vegas ~6:30 PM for dinner downtown, then one stop at the LAS Rent-A-Car Center at 9 PM: return the Versa, pick up the Rogue, on the road ~9:20 PM for the drive to Saddle West in Pahrump on NV-160 — about 1 hour 10 minutes, arrive ~10:30 PM.
+Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils State Park in North Las Vegas for the Tule Springs stamp and the fossil exhibits, the Lake Mead Visitor Center in Boulder City for the Lake Mead stamp, and the Tule Springs Fossil Beds trailhead — all in the Enterprise Versa picked up at LAS at 11 AM ($49.72 for the day). Back in Las Vegas ~6:30 PM for dinner downtown and the grocery stock-up (case of water, bread/PB, trail snacks — Pahrump's stores close around 10 PM, before the ~10:30 PM arrival), then one stop at the LAS Rent-A-Car Center at 9 PM: return the Versa, pick up the Rogue, on the road ~9:20 PM for the drive to Saddle West in Pahrump on NV-160 — about 1 hour 10 minutes, arrive ~10:30 PM.
 
 **Leave from the hotel:** ~2:00 PM, after work (Ellis Island Hotel Casino & Brewery, 4250 Koval Ln — ~31-min drive to Ice Age Fossils).
 
@@ -443,7 +443,7 @@ Not needed: the **Kelso Depot Visitor Center** is closed for repairs (exterior o
 
 ## Places to eat {#places-to-eat}
 
-Vegetarian options at each stop of the trip. Inside Death Valley there are only the resort restaurants — no fast food and no real grocery beyond the general stores — so stock up in Las Vegas or Pahrump on Friday night.
+Vegetarian options at each stop of the trip. Inside Death Valley there are only the resort restaurants — no fast food and no real grocery beyond the general stores — so stock up in Las Vegas on Friday evening before the 9 PM rental swap — Pahrump's stores close around 10 PM, before the ~10:30 PM arrival.
 
 **Las Vegas — Thu Dec 17, Fri Dec 18, Wed Dec 23**
 
@@ -488,7 +488,7 @@ No real grocery inside either park, so the packable food comes from the towns on
 
 - [**Panera Bread**](https://www.google.com/maps/search/?api=1&query=Panera+Bread+2400+S+Rancho+Dr+Las+Vegas+NV) (2400 S Rancho Dr, 6:30 AM–10 PM; also 5130 S Fort Apache Rd, drive-thru) — sandwiches, soups, and salads with vegetarian options like the Mediterranean Veggie sandwich; Rapid Pick-Up to grab and go. They also sell whole loaves of bread for the trail sandwiches. [Map](https://www.google.com/maps/search/?api=1&query=Panera+Bread+2400+S+Rancho+Dr+Las+Vegas+NV)
 
-**Pahrump — Fri Dec 18 night, Mon Dec 21 morning**
+**Pahrump — Sat Dec 19 evening restock, Mon Dec 21 morning**
 
 - There is no Panera in Pahrump — the nearest is back in Las Vegas. The stock-up stop here is the grocery instead:
 - [**Albertsons**](https://www.google.com/maps/search/?api=1&query=Albertsons+200+S+Hwy+160+Pahrump+NV) (200 S Hwy 160, 6 AM–10 PM) — full grocery with deli and bakery: bread, peanut butter, trail snacks, water. [Map](https://www.google.com/maps/search/?api=1&query=Albertsons+200+S+Hwy+160+Pahrump+NV)
@@ -508,7 +508,7 @@ No real grocery inside either park, so the packable food comes from the towns on
 ## Know before you go {#know-before-you-go}
 
 - **Download offline maps before the parks** — Google Maps areas, AllTrails trail maps, and the NPS app on home Wi-Fi before departure. Cell service is spotty to nonexistent inside both parks.
-- **Water and gas are scarce in Death Valley** — stock up in Las Vegas or Pahrump on Friday night.
+- **Water and gas are scarce in Death Valley** — stock up in Las Vegas on Friday evening before the rental swap.
 - **Friday's drive arrives ~10:30 PM** — NV-160 straight from Las Vegas to Saddle West in Pahrump; the late arrival is flagged with the hotel (775-727-1111) either way.
 - **No toll roads on this loop** — decline the toll pass at the rental counter.
 - **Parking lots fill up** — Golden Canyon, Ryan Mountain, Hidden Valley, Barker Dam, Split Rock and Keys View can all fill or close when full (NPS), so start early and if a lot is full, move on to the next stop and swing back.
@@ -540,7 +540,7 @@ December desert: mild days, cold mornings and nights, no cell service in the par
 - [ ] Trail snacks and food for the long Monday drive through the preserve
 - [ ] Sunscreen and lip balm — the desert sun is strong even in December
 
-**Food to pack / make ourselves** — buy it all Friday night in Las Vegas or Pahrump; there is no real grocery inside the parks
+**Food to pack / make ourselves** — buy it all in Las Vegas on Friday evening before the 9 PM rental swap (Pahrump stores close ~10 PM, before arrival); there is no real grocery inside the parks
 
 - [ ] Bread — a loaf (Panera sells whole loaves, or from Albertsons / Stater Bros)
 - [ ] Peanut butter + jam
