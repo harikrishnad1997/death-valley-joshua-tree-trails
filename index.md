@@ -40,7 +40,7 @@ Every hike, viewpoint, and scramble on the trip, with its AllTrails page and a G
 ## Trip at a glance {#trip-at-a-glance}
 
 - **Dates:** Dec 17–23, 2026 — fly into Las Vegas, five park days Sat Dec 19 – Wed Dec 23, fly home on the Wed night redeye.
-- **Fri Dec 18:** work in Las Vegas till 2 PM PT, then Ice Age Fossils State Park, Lake Mead Visitor Center + Tule Springs in the afternoon; back ~6:30 PM, dinner downtown; 9 PM rental pickup at LAS, night drive to Furnace Creek via US-95 (Alien Center if the pickup is on time).
+- **Fri Dec 18:** work in Las Vegas till 2 PM PT, then Ice Age Fossils State Park, Lake Mead Visitor Center + Tule Springs in the afternoon; back ~6:30 PM, dinner downtown; 9 PM at LAS: return the Versa, pick up the Rogue, night drive straight to Pahrump via Furnace Creek.
 - **Flights:** United. Out — **Thu Dec 17, UA 777**, ORD 8:20 PM → LAS 10:38 PM ([Track UA 777](https://www.flightaware.com/live/flight/UAL777/history/20261217/0230Z/KORD/KLAS)). Home — **Wed Dec 23, UA 2102**, LAS 11:50 PM → ORD 5:31 AM Thu Dec 24 ([Track UA 2102](https://www.flightaware.com/live/flight/UAL2102/history/20261223/0800Z/KLAS/KORD)).
 - **Route:** Death Valley first, then Mojave National Preserve on the Mon Dec 21 transfer day, then Joshua Tree.
 - **Lodging:** Las Vegas Thu Dec 17 — Ellis Island Hotel Casino & Brewery, BOOKED; Pahrump Fri–Sun Dec 18–20 — Saddle West Hotel Casino, BOOKED ($256.15, 3 nights, King); Joshua Tree town Mon–Tue Dec 21–22 — Safari Motor Inn, BOOKED ($148). All three hotels booked.
@@ -163,7 +163,7 @@ Every stop on one map: 🟤 **Fri Dec 18** (Las Vegas: Ice Age Fossils, Lake Mea
 
 ## Fri Dec 18 — Las Vegas: Ice Age Fossils, Lake Mead + Tule Springs, then the night drive {#day-0}
 
-Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils State Park in North Las Vegas for the Tule Springs stamp and the fossil exhibits, the Lake Mead Visitor Center in Boulder City for the Lake Mead stamp, and the Tule Springs Fossil Beds trailhead — all in the Enterprise Versa picked up at LAS at 11 AM ($49.72 for the day, due back 10 PM). Back in Las Vegas ~6:30 PM for dinner downtown, then the 9 PM Rogue pickup at LAS before the night drive to Saddle West in Pahrump via Furnace Creek (US-95) — with the Area 51 Alien Center as a conditional stop, only if the pickup runs on time (it closes 11 PM; if the pickup runs late, skip it and drive straight to Pahrump on NV-160 instead). The Versa's 10 PM return and the Rogue's 9 PM pickup overlap — the evening handover is still to be settled.
+Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils State Park in North Las Vegas for the Tule Springs stamp and the fossil exhibits, the Lake Mead Visitor Center in Boulder City for the Lake Mead stamp, and the Tule Springs Fossil Beds trailhead — all in the Enterprise Versa picked up at LAS at 11 AM ($49.72 for the day). Back in Las Vegas ~6:30 PM for dinner downtown, then one stop at the LAS Rent-A-Car Center at 9 PM: return the Versa, pick up the Rogue, on the road ~9:20 PM for the night drive to Saddle West in Pahrump via Furnace Creek (US-95) — straight through, no Alien Center stop.
 
 **Leave from the hotel:** ~2:00 PM, after work (Ellis Island Hotel Casino & Brewery, 4250 Koval Ln — ~31-min drive to Ice Age Fossils).
 
@@ -178,7 +178,6 @@ Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils Stat
 | [Ice Age Fossils State Park](https://www.google.com/maps/search/?api=1&query=36.318764,-115.205324) | — | ~45 min | ~2:30 PM | ~3:00 PM | [visitor center lot](https://www.google.com/maps/search/?api=1&query=36.318764,-115.205324) | [Map](https://www.google.com/maps/search/?api=1&query=36.318764,-115.205324) |
 | [Lake Mead Visitor Center (stamps)](https://www.google.com/maps/search/?api=1&query=36.009907,-114.796774) | — | ~25 min | ~4:05 PM | ~4:15 PM | [visitor center lot](https://www.google.com/maps/search/?api=1&query=36.009907,-114.796774) | [Map](https://www.google.com/maps/search/?api=1&query=36.009907,-114.796774) |
 | [Tule Springs Fossil Beds — Aliante trailhead](https://www.google.com/maps/search/?api=1&query=36.309226,-115.18898) | — | ~45 min | ~5:15 PM | ~6:00 PM | [Aliante kiosk lot](https://www.google.com/maps/search/?api=1&query=36.309226,-115.18898) | [Map](https://www.google.com/maps/search/?api=1&query=36.309226,-115.18898) |
-| [Area 51 Alien Center](https://www.google.com/maps/search/?api=1&query=36.643747,-116.395994) — **CONDITIONAL** | — | ~30 min | ~10:30 PM | — | [lot on US-95](https://www.google.com/maps/search/?api=1&query=36.643747,-116.395994) | [Map](https://www.google.com/maps/search/?api=1&query=36.643747,-116.395994) |
 
 *Leave by = the next stop's Start at stop minus the estimated drive (Friday Vegas traffic included, rounded to 5 min). Friday afternoon is tight: Ice Age needs to be ~30 minutes (not 45) to make Lake Mead by 4:05, and Lake Mead is stamps-only, ~10 minutes. Tule Springs ~6:00 PM gets you back to Vegas for dinner and the 9 PM rental pickup.*
 
@@ -188,9 +187,8 @@ Work in Las Vegas till 2 PM PT, then the afternoon is free: Ice Age Fossils Stat
 - [**Ice Age Fossils State Park**](https://www.google.com/maps/search/?api=1&query=36.318764,-115.205324) — Nevada's newest state park (opened January 2024) on the same Ice Age fossil beds: visitor center with mammoth exhibits, a short film, and a gift shop, plus the Megafauna Trail (0.3 mi) with life-sized sculptures. Open Wed–Sun 8 AM–4:30 PM, last entry 4 PM; $3/person (kids 12 and under free). Get the Tule Springs Fossil Beds stamp here. 8660 N Decatur Blvd, North Las Vegas.
 - [**Lake Mead Visitor Center**](https://www.google.com/maps/search/?api=1&query=36.009907,-114.796774) — the Alan Bible Visitor Center in Boulder City, open daily 9 AM–4:30 PM. Get the Lake Mead stamp here — a short stop this time, since the Tule Springs stamp is already in the book from Ice Age Fossils (this desk holds it too, as a backup). Exhibits, a park film, and a desert garden. Free to enter from the Boulder City side.
 - [**Tule Springs Fossil Beds — Aliante trailhead**](https://www.google.com/maps/search/?api=1&query=36.309226,-115.18898) — the monument protects Ice Age fossil beds (mammoth, dire wolf, ground sloth). No visitor center, restrooms, or water on site — the Aliante kiosk parking area (open 7 AM–7 PM) is the way in for a short walk on the beds. Bring water; there's no shade.
-- [**Area 51 Alien Center — CONDITIONAL**](https://www.google.com/maps/search/?api=1&query=36.643747,-116.395994) — alien-themed roadside stop on US-95 in Amargosa Valley: diner, gift shop, gas. Open daily 5 AM–11 PM. Only if the 9 PM rental pickup runs on time — you'd reach it ~10:30 PM, and it pushes Furnace Creek to ~12:30 AM (Saddle West ~1:50 AM). If the pickup runs late, skip it and drive straight to Pahrump on NV-160 instead.
 
-Sleep: Saddle West Hotel Casino, Pahrump — night drive via Furnace Creek (arrive ~midnight, ~12:30 AM with the Alien Center stop), then on to Pahrump ~1:20 AM (~1:50 AM with the Alien Center stop).
+Sleep: Saddle West Hotel Casino, Pahrump — night drive via Furnace Creek (arrive ~midnight), on to Pahrump ~1:35 AM.
 
 ## Sat Dec 19 — Death Valley east / central {#day-1}
 
@@ -511,7 +509,7 @@ No real grocery inside either park, so the packable food comes from the towns on
 
 - **Download offline maps before the parks** — Google Maps areas, AllTrails trail maps, and the NPS app on home Wi-Fi before departure. Cell service is spotty to nonexistent inside both parks.
 - **Water and gas are scarce in Death Valley** — stock up in Las Vegas or Pahrump on Friday night.
-- **Friday's drive arrives ~1:20 AM** — flag the very late arrival with Saddle West in Pahrump (775-727-1111) so the room is held.
+- **Friday's drive arrives ~1:35 AM** — the very late arrival is flagged with Saddle West in Pahrump (775-727-1111) so the room is held.
 - **No toll roads on this loop** — decline the toll pass at the rental counter.
 - **Parking lots fill up** — Golden Canyon, Ryan Mountain, Hidden Valley, Barker Dam, Split Rock and Keys View can all fill or close when full (NPS), so start early and if a lot is full, move on to the next stop and swing back.
 - **Table start times are estimates (~)** — built from the hike times and the day's anchors (sunrise/sunset, visitor center hours). Hike times are AllTrails' figures; where AllTrails lists none, the cell notes its source: (mirror) = AllTrails data on another site, (NPS) = the park service, (guides) = hiking guides.
