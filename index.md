@@ -8,6 +8,8 @@ title: Death Valley + Joshua Tree Trip, Dec 19–23, 2026
 **Five park days · Sat Dec 19 – Wed Dec 23, 2026 · Death Valley → Mojave National Preserve → Joshua Tree**
 Every hike, viewpoint, and scramble on the trip, with its AllTrails page and a Google Maps pin. Distances are AllTrails' figures unless noted. All 29 stops in the plan have an AllTrails trail page, plus Travelers Monument and Castle Mountains as optional Monday stops, and Wall Street Mill as an optional Tuesday detour, and Oasis of Mara as an optional Wednesday stop.
 
+**Offline copy:** [download the single-file HTML version](offline.html) — save it to your phone for the parks, where there's no signal. Tables and text read offline; AllTrails/Map links need internet when tapped.
+
 <style>
 .trip-fig { margin: 14px 0; }
 .trip-fig img { width: 100%; height: auto; border-radius: 10px; display: block; }
