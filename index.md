@@ -237,6 +237,8 @@ The canyon day, and the longest hiking day in Death Valley. Golden Canyon and Go
 
 **Leave from the hotel:** ~5:40 AM (Saddle West Hotel Casino, Pahrump — ~80-min drive to Golden Canyon, arrive ~7:00 AM).
 
+**Okay to skip if tired:** Desolation Canyon first — it's the scramble-heavy one and the badlands scenery overlaps Golden Canyon/Gower Gulch. The Mesquite Dunes can be shortened to the first ridge instead of the tallest dune. Keep Golden Canyon/Gower Gulch and Mosaic Canyon; those are the day.
+
 **Hotel:** [Saddle West Hotel Casino](https://www.google.com/maps/search/?api=1&query=36.2029,-115.979), 1220 S Hwy 160, Pahrump, NV 89048 (775-727-1111) — BOOKED, 3 nights Dec 18–21, King, $256.15; check-in 3 PM, check-out Mon 11 AM; free cancel before Dec 16.
 
 <iframe src="map.html?day=day2" width="100%" style="border:1px solid #ccc; border-radius:8px; height:60vh; min-height:420px;" title="Map for Sunday Dec 20 — Death Valley canyons"></iframe>
@@ -307,6 +309,8 @@ The full Joshua Tree day: Ryan Mountain first for the morning light, then the sh
 
 **Leave from the hotel:** ~6:25 AM (Safari Motor Inn, Joshua Tree — ~30-min drive to Ryan Mountain, arrive ~6:55 AM).
 
+**Okay to skip if tired:** Hall of Horrors and Skull Rock first (Skull Rock reads fine from the road pullout), then shorten Split Rock to the 1-mile lollipop. Wall Street Mill is already optional. Keep Ryan Mountain, Hidden Valley, Barker Dam, and Inspiration Peak/Keys View for sunset.
+
 **Hotel:** [Safari Motor Inn](https://www.google.com/maps/search/?api=1&query=34.1345296,-116.3116181), 61959 29 Palms Hwy, Joshua Tree, CA 92252 (760-366-1113) — BOOKED, 2 nights Dec 21–23, $148, pay at property; check-in after 2 PM, before 9:30 PM; check-out before 11 AM.
 
 <iframe src="map.html?day=day4" width="100%" style="border:1px solid #ccc; border-radius:8px; height:60vh; min-height:420px;" title="Map for Tuesday Dec 22 — Joshua Tree west/central"></iframe>
@@ -349,6 +353,8 @@ Sleep: Joshua Tree town.
 The last day: Mastodon Peak Loop at sunrise (leave the Safari Motor Inn ~4:30 AM — the drive to Cottonwood Spring is ~80–95 min via Park Blvd and Pinto Basin Road — summit for the 6:46 AM sunrise), Arch Rock, then Warren Peak via Black Rock — the big hike, picked Dec 1 for its panoramic summit views. An optional first stop, if you leave early (~4:15 AM): the Oasis of Mara palm loop at the Twentynine Palms visitor center — a quick look only. Cholla Cactus Garden is out — fully closed Nov 30, 2026–Apr 29, 2027 for trail work. No Barstow detour anymore — the Mojave stamp was got at Hole-in-the-Wall on Monday — so after the hike it's south to Palm Desert for the Santa Rosa and San Jacinto Mountains National Monument stamp and the Randall Henderson loop, then the drive to Las Vegas for the Wednesday night flight home (car back by 9 PM, UA 2102 at 11:50 PM — [Track UA 2102](https://www.flightaware.com/live/flight/UAL2102/history/20261223/0800Z/KLAS/KORD)).
 
 **Leave from the hotel:** ~4:30 AM (Safari Motor Inn, Joshua Tree — ~80–95-min drive to Cottonwood Spring; ~4:15 AM with the optional Oasis of Mara first stop).
+
+**Okay to skip if tired:** Randall Henderson Loop first — it's after Warren Peak and before the drive to LAS, so dropping it buys buffer for the flight. Arch Rock is quick either way. Keep Mastodon Peak at sunrise and Warren Peak; those are the day.
 
 **Hotel:** [Safari Motor Inn](https://www.google.com/maps/search/?api=1&query=34.1345296,-116.3116181), 61959 29 Palms Hwy, Joshua Tree, CA 92252 (760-366-1113) — BOOKED, 2 nights Dec 21–23, $148, pay at property; check-in after 2 PM, before 9:30 PM; check-out before 11 AM.
 
