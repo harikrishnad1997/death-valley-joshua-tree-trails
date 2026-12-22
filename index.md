@@ -307,7 +307,7 @@ Sleep: Safari Motor Inn, Joshua Tree town (check in before 9:30 PM — this plan
 
 The full Joshua Tree day: Ryan Mountain first for the morning light, then the short loops — Hidden Valley, Barker Dam, Hall of Horrors, Skull Rock, Split Rock — and up to Keys View for the afternoon, with the steep, partly unmarked Inspiration Peak climb from the Keys View lot before sunset at Keys View itself (4:40 PM; start the climb by ~2:30 PM). Wall Street Mill (the 1930s gold mill) is an optional detour from the Barker Dam lot — it doesn't move the afternoon times.
 
-**Leave from the hotel:** ~6:25 AM (Safari Motor Inn, Joshua Tree — ~30-min drive to Ryan Mountain, arrive ~6:55 AM).
+**Leave from the hotel:** ~6:00 AM (Safari Motor Inn, Joshua Tree — ~30-min drive to Ryan Mountain, arrive ~6:30 AM, climb through the 6:47 AM sunrise).
 
 **Okay to skip if tired:** Hall of Horrors and Skull Rock first (Skull Rock reads fine from the road pullout), then shorten Split Rock to the 1-mile lollipop. Wall Street Mill is already optional. Keep Ryan Mountain, Hidden Valley, Barker Dam, and Inspiration Peak/Keys View for sunset.
 
@@ -319,7 +319,7 @@ The full Joshua Tree day: Ryan Mountain first for the morning light, then the sh
 
 | Stop | Distance | Time | Start at stop | Leave by | Parking | Links |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Ryan Mountain Trail](https://www.google.com/maps/search/?api=1&query=34.00257,-116.13594) | 2.9 mi | 2–2.5 hr | ~7:00 AM | ~9:10 AM | [Ryan lot](https://www.google.com/maps/search/?api=1&query=34.00257,-116.13594) | [AllTrails](https://www.alltrails.com/trail/us/california/ryan-mountain-trail) · [Map](https://www.google.com/maps/search/?api=1&query=34.00257,-116.13594) · [Post](https://www.instagram.com/p/DW4M3C_luoy/) |
+| [Ryan Mountain Trail](https://www.google.com/maps/search/?api=1&query=34.00257,-116.13594) | 2.9 mi | 2–2.5 hr | ~6:30 AM | ~8:45 AM | [Ryan lot](https://www.google.com/maps/search/?api=1&query=34.00257,-116.13594) | [AllTrails](https://www.alltrails.com/trail/us/california/ryan-mountain-trail) · [Map](https://www.google.com/maps/search/?api=1&query=34.00257,-116.13594) · [Post](https://www.instagram.com/p/DW4M3C_luoy/) |
 | [Joshua Tree Visitor Center (stamp + café)](https://www.google.com/maps/search/?api=1&query=Joshua+Tree+Visitor+Center+6554+Park+Blvd+Joshua+Tree+CA) | — | ~30 min | ~9:45 AM | ~10:10 AM | [VC lot](https://www.google.com/maps/search/?api=1&query=Joshua+Tree+Visitor+Center+6554+Park+Blvd+Joshua+Tree+CA) | [Map](https://www.google.com/maps/search/?api=1&query=Joshua+Tree+Visitor+Center+6554+Park+Blvd+Joshua+Tree+CA) |
 | [Hidden Valley Nature Trail](https://www.google.com/maps/search/?api=1&query=34.012466,-116.168057) | 1.0 mi | 0.5–1 hr | ~10:30 AM | ~11:05 AM | [Hidden Valley lot](https://www.google.com/maps/search/?api=1&query=34.012466,-116.168057) | [AllTrails](https://www.alltrails.com/en-gb/trail/us/california/hidden-valley--3) · [Map](https://www.google.com/maps/search/?api=1&query=34.012466,-116.168057) · [Post](https://www.instagram.com/p/DaN7_7Jlkhq/) |
 | [Barker Dam Trail](https://www.google.com/maps/search/?api=1&query=34.0251,-116.142) | 1.3 mi | 0.5–1 hr | ~11:15 AM | ~11:40 AM | [Barker Dam lot](https://www.google.com/maps/search/?api=1&query=34.0251,-116.142) | [AllTrails](https://www.alltrails.com/trail/us/california/barker-dam--2) · [Map](https://www.google.com/maps/search/?api=1&query=34.0251,-116.142) |
