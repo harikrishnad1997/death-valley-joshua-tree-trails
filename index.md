@@ -365,6 +365,7 @@ The last day, eased off (Hari tired, decided Dec 22–23): sleep in, leave the S
 | --- | --- | --- | --- | --- | --- | --- |
 | [Mastodon Peak Loop](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) | 3 mi | 1.5–2.5 hr | ~10:00 AM | ~11:30 AM | [Cottonwood Spring lot](https://www.google.com/maps/search/?api=1&query=33.737,-115.811) | [AllTrails](https://www.alltrails.com/trail/us/california/mastodon-peak) · [Map](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) |
 | [Arch Rock Nature Trail](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) | 1.2 mi | 0.5–1 hr | ~12:15 PM | ~1:00 PM | [Arch Rock lot](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) | [AllTrails](https://www.alltrails.com/trail/us/california/arch-rock-trail--2) · [Map](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) · [Post](https://www.instagram.com/p/DW4M3C_luoy/) |
+| [West Side Trail Short Loop — **OPTIONAL**](https://www.google.com/maps/search/?api=1&query=34.07155,-116.3909) | 1.6 mi | 0.5–1 hr | ~2:00 PM (optional) | — | [Black Rock Campground](https://www.google.com/maps/search/?api=1&query=34.07155,-116.3909) | [AllTrails](https://www.alltrails.com/trail/us/california/west-side-trail-short-loop) · [Map](https://www.google.com/maps/search/?api=1&query=34.07155,-116.3909) |
 
 *Leave by = the next stop's Start at stop minus the estimated drive (rounded to 5 min). Warren Peak dropped Dec 23 (tired, last day); Palm Desert/Santa Rosa stamp dropped Dec 22 — visitor center closed Wednesdays. After Arch Rock, easy drive to LAS — car back by 9 PM, flight 11:50 PM.*
 
@@ -374,6 +375,7 @@ The last day, eased off (Hari tired, decided Dec 22–23): sleep in, leave the S
 
 - [**Mastodon Peak Loop**](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) — a 3-mile loop from the Cottonwood Spring lot in the park's south end, 375 ft of gain, moderate. Start ~10:00 AM, back at the lot by ~11:30 AM. Replacing Cholla Cactus Garden (closed Nov 30, 2026–Apr 29, 2027).
 - [**Arch Rock Nature Trail**](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) — a 1.2-mile loop to the park's best-known granite arch, a 30-foot span on the White Tank Campground trail. Good morning light.
+- [**West Side Trail Short Loop**](https://www.google.com/maps/search/?api=1&query=34.07155,-116.3909) — **Optional**, added Dec 23: 1.6-mile loop from Black Rock Campground to a high viewpoint with San Gorgonio views, on the way out west. Short version of the 4.7-mile West Side Loop — don't follow the full-loop signs.
 
 ## Potential hikes to ask the ranger about {#potential-hikes}
 
