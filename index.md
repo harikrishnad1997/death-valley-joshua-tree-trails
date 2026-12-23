@@ -347,13 +347,13 @@ The full Joshua Tree day: Ryan Mountain first for the morning light, then the sh
 
 Sleep: Joshua Tree town.
 
-## Wed Dec 23 — Joshua Tree east + the big hike {#day-5}
+## Wed Dec 23 — Joshua Tree east, easy last day {#day-5}
 
-The last day: Mastodon Peak Loop at sunrise (leave the Safari Motor Inn ~4:30 AM — the drive to Cottonwood Spring is ~80–95 min via Park Blvd and Pinto Basin Road — summit for the 6:46 AM sunrise), Arch Rock, then Warren Peak via Black Rock — the big hike, picked Dec 1 for its panoramic summit views. Oasis of Mara was done Tue Dec 22. Cholla Cactus Garden is out — fully closed Nov 30, 2026–Apr 29, 2027 for trail work. No Barstow detour anymore — the Mojave stamp was got at Hole-in-the-Wall on Monday — Palm Desert is out — the Santa Rosa visitor center is closed Wednesdays, so no stamp — so after the hikes it's the drive to Las Vegas for the Wednesday night flight home (car back by 9 PM, UA 2102 at 11:50 PM — [Track UA 2102](https://www.flightaware.com/live/flight/UAL2102/history/20261223/0800Z/KLAS/KORD)).
+The last day, eased off (Hari tired, decided Dec 22–23): sleep in, leave the Safari Motor Inn ~8:30 AM, Mastodon Peak Loop ~10:00 AM (drive to Cottonwood Spring ~80–95 min via Park Blvd and Pinto Basin Road), then Arch Rock on the way back north. Warren Peak dropped. Oasis of Mara was done Tue Dec 22. Cholla Cactus Garden is out — fully closed Nov 30, 2026–Apr 29, 2027 for trail work. No Barstow detour anymore — the Mojave stamp was got at Hole-in-the-Wall on Monday — Palm Desert is out — the Santa Rosa visitor center is closed Wednesdays, so no stamp — so after the hikes it's the drive to Las Vegas for the Wednesday night flight home (car back by 9 PM, UA 2102 at 11:50 PM — [Track UA 2102](https://www.flightaware.com/live/flight/UAL2102/history/20261223/0800Z/KLAS/KORD)).
 
-**Leave from the hotel:** ~4:30 AM (Safari Motor Inn, Joshua Tree — ~80–95-min drive to Cottonwood Spring).
+**Leave from the hotel:** ~8:30 AM (Safari Motor Inn, Joshua Tree — ~80–95-min drive to Cottonwood Spring). Check out before leaving.
 
-**Okay to skip if tired:** Warren Peak — 5.7 mi / 1,110 ft is the big ask; Mastodon sunrise and Arch Rock are the keepers.
+**Okay to skip if tired:** Arch Rock is quick either way; Mastodon Peak is the day's hike.
 
 **Hotel:** [Safari Motor Inn](https://www.google.com/maps/search/?api=1&query=34.1345296,-116.3116181), 61959 29 Palms Hwy, Joshua Tree, CA 92252 (760-366-1113) — BOOKED, 2 nights Dec 21–23, $148, pay at property; check-in after 2 PM, before 9:30 PM; check-out before 11 AM.
 
@@ -363,19 +363,17 @@ The last day: Mastodon Peak Loop at sunrise (leave the Safari Motor Inn ~4:30 AM
 
 | Stop | Distance | Time | Start at stop | Leave by | Parking | Links |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Mastodon Peak Loop 🌅 6:46 AM](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) | 3 mi | 1.5–2.5 hr | ~6:00 AM | ~8:00 AM | [Cottonwood Spring lot](https://www.google.com/maps/search/?api=1&query=33.737,-115.811) | [AllTrails](https://www.alltrails.com/trail/us/california/mastodon-peak) · [Map](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) |
-| [Arch Rock Nature Trail](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) | 1.2 mi | 0.5–1 hr | ~8:30 AM | ~9:15 AM | [Arch Rock lot](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) | [AllTrails](https://www.alltrails.com/trail/us/california/arch-rock-trail--2) · [Map](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) · [Post](https://www.instagram.com/p/DW4M3C_luoy/) |
-| [Warren Peak](https://www.google.com/maps/search/?api=1&query=34.0551,-116.4072) | 5.7 mi | 3–3.5 hr | ~10:00 AM | ~1:15 PM | [Black Rock trailhead](https://www.google.com/maps/search/?api=1&query=34.07155,-116.3909) | [AllTrails](https://www.alltrails.com/trail/us/california/black-rock-canyon-trail-to-warren-peak) · [Map](https://www.google.com/maps/search/?api=1&query=34.0551,-116.4072) · [Reel](https://www.instagram.com/reel/Df5K0FFO__V/) |
+| [Mastodon Peak Loop](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) | 3 mi | 1.5–2.5 hr | ~10:00 AM | ~11:30 AM | [Cottonwood Spring lot](https://www.google.com/maps/search/?api=1&query=33.737,-115.811) | [AllTrails](https://www.alltrails.com/trail/us/california/mastodon-peak) · [Map](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) |
+| [Arch Rock Nature Trail](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) | 1.2 mi | 0.5–1 hr | ~12:15 PM | ~1:00 PM | [Arch Rock lot](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) | [AllTrails](https://www.alltrails.com/trail/us/california/arch-rock-trail--2) · [Map](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) · [Post](https://www.instagram.com/p/DW4M3C_luoy/) |
 
-*Leave by = the next stop's Start at stop minus the estimated drive (rounded to 5 min). Mastodon Peak Loop: start by ~6:00 AM to reach the summit for the 6:46 AM sunrise. Warren Peak is the day's big hike (picked Dec 1) and the skip-first if tired. Palm Desert/Santa Rosa stamp dropped Dec 22 — visitor center closed Wednesdays.*
+*Leave by = the next stop's Start at stop minus the estimated drive (rounded to 5 min). Warren Peak dropped Dec 23 (tired, last day); Palm Desert/Santa Rosa stamp dropped Dec 22 — visitor center closed Wednesdays. After Arch Rock, easy drive to LAS — car back by 9 PM, flight 11:50 PM.*
 
 
 
 **The stops, in order:**
 
-- [**Mastodon Peak Loop**](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) — a 3-mile loop from the Cottonwood Spring lot in the park's south end, 375 ft of gain, moderate. Start by ~6:00 AM to catch the 6:46 AM sunrise from the summit, and you're back at the lot by ~8:00 AM. The sunrise stop, replacing Cholla Cactus Garden (closed Nov 30, 2026–Apr 29, 2027).
+- [**Mastodon Peak Loop**](https://www.google.com/maps/search/?api=1&query=33.737,-115.8107) — a 3-mile loop from the Cottonwood Spring lot in the park's south end, 375 ft of gain, moderate. Start ~10:00 AM, back at the lot by ~11:30 AM. Replacing Cholla Cactus Garden (closed Nov 30, 2026–Apr 29, 2027).
 - [**Arch Rock Nature Trail**](https://www.google.com/maps/search/?api=1&query=33.9899,-116.02275) — a 1.2-mile loop to the park's best-known granite arch, a 30-foot span on the White Tank Campground trail. Good morning light.
-- [**Warren Peak**](https://www.google.com/maps/search/?api=1&query=34.0551,-116.4072) — a 5.7-mile out-and-back from the Black Rock Canyon trailhead to the 5,103-foot summit in the park's quiet northwest corner — panoramic views of San Gorgonio, San Jacinto, the Coachella Valley, and the Salton Sea. About 3–3.5 hours; the trailhead is at Black Rock Campground, near campsite 30 (a separate, isolated area — you leave the park via the west entrance and re-enter). The day's big hike, picked Dec 1 — 4.8/5 on AllTrails, the joint-best of the three.
 
 ## Potential hikes to ask the ranger about {#potential-hikes}
 
